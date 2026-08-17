@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_ProteusClone_FILE /home/skyboy/Downloads/ProteusClone/build/ProteusClone)
+set(__QT_DEPLOY_TARGET_ProteusClone_TYPE EXECUTABLE)

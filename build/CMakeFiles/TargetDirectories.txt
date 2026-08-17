@@ -1,0 +1,5 @@
+/home/skyboy/Downloads/ProteusClone/build/CMakeFiles/ProteusClone.dir
+/home/skyboy/Downloads/ProteusClone/build/CMakeFiles/edit_cache.dir
+/home/skyboy/Downloads/ProteusClone/build/CMakeFiles/rebuild_cache.dir
+/home/skyboy/Downloads/ProteusClone/build/CMakeFiles/ProteusClone_autogen_timestamp_deps.dir
+/home/skyboy/Downloads/ProteusClone/build/CMakeFiles/ProteusClone_autogen.dir

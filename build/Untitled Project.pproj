@@ -1,0 +1,99 @@
+{
+    "createdAt": "2026-07-23T15:09:49",
+    "customHeightMm": 210,
+    "customWidthMm": 297,
+    "name": "Untitled Project",
+    "pageOrientation": 1,
+    "pageSizeType": 0,
+    "schematic": {
+        "activeComponents": [
+            "resistor",
+            "and_gate",
+            "not_gate",
+            "d_flip_flop",
+            "pulse_generator"
+        ],
+        "components": [
+            {
+                "designator": "CLK1",
+                "id": "pulse_generator",
+                "mirrorH": false,
+                "mirrorV": false,
+                "rotation": 0,
+                "value": "1kHz",
+                "x": 340,
+                "y": 500
+            },
+            {
+                "designator": "U6",
+                "id": "d_flip_flop",
+                "mirrorH": false,
+                "mirrorV": false,
+                "rotation": 0,
+                "value": "",
+                "x": 380,
+                "y": 400
+            },
+            {
+                "designator": "U5",
+                "id": "d_flip_flop",
+                "mirrorH": false,
+                "mirrorV": false,
+                "rotation": 0,
+                "value": "",
+                "x": 580,
+                "y": 560
+            },
+            {
+                "designator": "U4",
+                "gateDelayNs": 5,
+                "gateInputCount": 1,
+                "id": "not_gate",
+                "mirrorH": false,
+                "mirrorV": false,
+                "rotation": 0,
+                "value": "",
+                "x": 380,
+                "y": 560
+            },
+            {
+                "designator": "U3",
+                "gateDelayNs": 7,
+                "gateInputCount": 2,
+                "id": "and_gate",
+                "mirrorH": false,
+                "mirrorV": false,
+                "rotation": 0,
+                "value": "",
+                "x": 560,
+                "y": 440
+            },
+            {
+                "designator": "U2",
+                "gateDelayNs": 7,
+                "gateInputCount": 2,
+                "id": "and_gate",
+                "mirrorH": false,
+                "mirrorV": false,
+                "rotation": 0,
+                "value": "",
+                "x": 440,
+                "y": 460
+            },
+            {
+                "designator": "U1",
+                "gateDelayNs": 7,
+                "gateInputCount": 2,
+                "id": "and_gate",
+                "mirrorH": false,
+                "mirrorV": false,
+                "rotation": 0,
+                "value": "",
+                "x": 460,
+                "y": 520
+            }
+        ],
+        "wires": [
+        ]
+    }
+}
